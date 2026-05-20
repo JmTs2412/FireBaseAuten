@@ -19,9 +19,9 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.jmts.firebaseauten.data.AuthRepository
 import com.jmts.firebaseauten.data.DataStoreManager
-import com.jmts.firebaseauten.ui.screens.HomeScreen
-import com.jmts.firebaseauten.ui.screens.LoginScreen
-import com.jmts.firebaseauten.ui.screens.RegisterScreen
+import com.jmts.firebaseauten.ui.sceens.HomeScreen
+import com.jmts.firebaseauten.ui.sceens.LoginScreen
+import com.jmts.firebaseauten.ui.sceens.RegisterScreen
 import com.jmts.firebaseauten.viewmodel.AuthViewModel
 import com.jmts.firebaseauten.viewmodel.AuthViewModelFactory
 

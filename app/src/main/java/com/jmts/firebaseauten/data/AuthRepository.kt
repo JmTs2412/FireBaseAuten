@@ -1,11 +1,11 @@
 package com.jmts.firebaseauten.data
 
-import com.google.firebase.auth.FireBaseAuten
+import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.UserProfileChangeRequest
 import kotlinx.coroutines.tasks.await
 
 class AuthRepository(private val dataStoreManager: DataStoreManager) {
-    private val firebaseAuten = FireBaseAuten.getInstance()
+    private val firebaseAuten = FirebaseAuth.getInstance()
 
     val isLoggedInFlow = dataStoreManager.isLoggedInFlow
     val userNameFlow = dataStoreManager.userNameFlow
